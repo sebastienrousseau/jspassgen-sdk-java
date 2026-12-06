@@ -63,7 +63,7 @@ The library is on Maven Central as `com.jspassgen:jspassgen`:
 <dependency>
   <groupId>com.jspassgen</groupId>
   <artifactId>jspassgen</artifactId>
-  <version>0.0.24</version>
+  <version>0.0.25</version>
 </dependency>
 ```
 
@@ -76,7 +76,7 @@ are no distribution packages.
 ## Requirements
 
 - Java 17 or newer at run time (`maven.compiler.release` 17).
-- To build: a JDK 17 or newer. `./mvnw` downloads Maven 3.10.1 and checks
+- To build: a JDK 17 or newer. `./mvnw` downloads Maven 3.10.2 and checks
   its SHA-256, so no system Maven is needed; any Maven 3.9.0 or newer also
   builds the project.
 - No runtime dependency beyond the JDK, and no network access at run time.
@@ -187,7 +187,7 @@ no measurement has been made, and the repository has no benchmark target.
   `randomInt` draws 32 bits and rejects values at or above the largest
   multiple of `max` below 2<sup>32</sup>, so every result is equally
   likely.
-- `com.jspassgen.Jspassgen.VERSION`: the library version, `0.0.24`.
+- `com.jspassgen.Jspassgen.VERSION`: the library version, `0.0.25`.
 
 ---
 

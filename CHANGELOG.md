@@ -16,6 +16,12 @@ each release moves by `0.0.1`, in lockstep with the suite.
   asset attached to a release has its SHA-256 in the notes. The 0.0.23
   and 0.0.24 notes omitted it; the 0.0.24 notes were corrected.
 
+### Changed
+
+- `./mvnw` runs Maven 3.10.2 instead of 3.10.1, checked against its
+  SHA-256 (cross-checked with the SHA-512 Maven Central publishes).
+  The library itself is unchanged.
+
 ## [0.0.24] - 2026-11-21
 
 In lockstep with the jspassgen suite's 0.0.24.
