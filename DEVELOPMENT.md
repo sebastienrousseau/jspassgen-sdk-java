@@ -12,7 +12,7 @@ pull-request etiquette.
 | Tool | Version | Why |
 | :--- | :--- | :--- |
 | JDK | 17 or newer (CI: Temurin 17 and 21; `mise.toml`: 21) | The build floor is `maven.compiler.release` 17 |
-| Maven | 3.10.1 via `./mvnw` (SHA-256 checked) | Any 3.9.0+ works |
+| Maven | 3.10.2 via `./mvnw` (SHA-256 checked) | Any 3.9.0+ works |
 | GNU Make | any | The task runner |
 | Optional | `osv-scanner`, `reuse`, `codespell`, `lychee`, Node.js (for `npx markdownlint-cli2`), `actionlint` | The audit, licence, spelling, link, Markdown and workflow gates |
 
