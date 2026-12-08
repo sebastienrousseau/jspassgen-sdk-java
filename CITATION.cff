@@ -11,7 +11,7 @@ abstract: >-
 authors:
   - family-names: Rousseau
     given-names: Sebastien
-version: "0.0.25"
+version: "0.0.26"
 date-released: "2026-12-08"
 license:
   - Apache-2.0

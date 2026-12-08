@@ -9,6 +9,7 @@ older `0.0.x` versions do not.
 
 | Version | Status | Receives security fixes? |
 | :--- | :--- | :--- |
+| 0.0.26 | In development, not released | Yes, once released |
 | 0.0.25 | Latest release | Yes |
 | 0.0.24 | Superseded by 0.0.25 | No |
 | 0.0.23 | Superseded by 0.0.24 | No |

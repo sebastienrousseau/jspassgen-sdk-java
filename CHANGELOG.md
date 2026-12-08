@@ -8,6 +8,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to the jspassgen suite's `0.0.x` versioning:
 each release moves by `0.0.1`, in lockstep with the suite.
 
+## [0.0.26] - Unreleased
+
+In lockstep with the jspassgen suite's 0.0.26.
+
+### Changed
+
+- The version is 0.0.26 in `pom.xml`, `Jspassgen.VERSION`,
+  `CITATION.cff`, the README install snippet and `VERSION` note, and
+  the `SECURITY.md` and `SUPPORT.md` support tables, which list 0.0.26
+  as in development while 0.0.25 stays the latest release. The
+  library's behaviour is unchanged.
+
 ## [0.0.25] - 2026-12-08
 
 In lockstep with the jspassgen suite's 0.0.25.
