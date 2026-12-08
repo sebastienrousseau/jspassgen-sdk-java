@@ -293,18 +293,37 @@
             <arg>-Werror</arg>
           </compilerArgs>
         </configuration>
+        <executions>
+          <execution>
+            <!-- The Jazzer fuzz tests live in src/fuzz/java, outside
+                 src/test, because OpenSSF Scorecard's Fuzzing check skips
+                 every file under src/test/. They compile and run with
+                 the unit tests; their inputs stay in src/test/resources. -->
+            <id>default-testCompile</id>
+            <configuration>
+              <compileSourceRoots>
+                <compileSourceRoot>${project.basedir}/src/test/java</compileSourceRoot>
+                <compileSourceRoot>${project.basedir}/src/fuzz/java</compileSourceRoot>
+              </compileSourceRoots>
+            </configuration>
+          </execution>
+        </executions>
       </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-pmd-plugin</artifactId>
         <configuration>
-          <!-- Complexity ceilings only (config/pmd/complexity.xml), on main
-               and test code; every violation fails the build. -->
+          <!-- Complexity ceilings only (config/pmd/complexity.xml), on main,
+               test and fuzz code; every violation fails the build. -->
           <targetJdk>17</targetJdk>
           <rulesets>
             <ruleset>config/pmd/complexity.xml</ruleset>
           </rulesets>
           <includeTests>true</includeTests>
+          <testSourceRoots>
+            <testSourceRoot>${project.basedir}/src/test/java</testSourceRoot>
+            <testSourceRoot>${project.basedir}/src/fuzz/java</testSourceRoot>
+          </testSourceRoots>
           <failurePriority>5</failurePriority>
           <printFailingErrors>true</printFailingErrors>
           <linkXRef>false</linkXRef>

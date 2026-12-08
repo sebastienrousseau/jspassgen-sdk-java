@@ -30,6 +30,7 @@ order, as the core.
 | `src/main/java/com/jspassgen/SecureRandomSource.java` | The `SecureRandom` implementation, unbiased `randomInt` |
 | `src/main/java/com/jspassgen/Jspassgen.java` | `VERSION` |
 | `src/test/java/com/jspassgen/` | Unit and statistical tests, `ScriptedRandom` |
+| `src/fuzz/java/com/jspassgen/` | Jazzer fuzz tests, `FuzzedRandom` (inputs in `src/test/resources`) |
 
 ## Where the guarantees are enforced
 

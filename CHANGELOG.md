@@ -15,6 +15,15 @@ each release moves by `0.0.1`, in lockstep with the suite.
 - The release notes' checksums list `SHA256SUMS` itself, so every
   asset attached to a release has its SHA-256 in the notes. The 0.0.23
   and 0.0.24 notes omitted it; the 0.0.24 notes were corrected.
+- OpenSSF Scorecard's Fuzzing check finds the Jazzer fuzz tests. Its
+  file scan skips every path under `src/test/`, so it never saw
+  `SecureRandomSourceFuzzTest` and scored the project as not fuzzed,
+  although the 0.0.23 entry below said it would recognise them.
+  `SecureRandomSourceFuzzTest` and `FuzzedRandom` move to
+  `src/fuzz/java`, which `pom.xml` adds to the test compilation and to
+  PMD; their inputs stay in `src/test/resources`, and every `mvn test`
+  still replays them. Scorecard 5.6.0 run locally scores Fuzzing 10
+  with this layout, 0 without it.
 
 ### Changed
 
