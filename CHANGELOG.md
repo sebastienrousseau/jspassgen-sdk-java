@@ -14,6 +14,15 @@ In lockstep with the jspassgen suite's 0.0.26.
 
 ### Changed
 
+- `mise.toml` pins every tool `make docs-lint` and `make audit` call,
+  at the versions CI runs: OSV-Scanner 2.7.1, codespell 2.4.3, REUSE
+  6.3.0, lychee 0.24.2, and Node.js 24.23.0 (npm 11.21.3) for
+  markdownlint, with uv 0.13.12 to install codespell and REUSE. After
+  `mise install`, `make check docs-lint audit` passes with no global
+  tool versions. Before, both targets failed unless every tool was
+  installed outside the repository (a mise shim with no version set
+  stops with "No version is set for shim"). JDK 21 and `./mvnw` are
+  unchanged; so is the library.
 - The version is 0.0.26 in `pom.xml`, `Jspassgen.VERSION`,
   `CITATION.cff`, the README install snippet and `VERSION` note, and
   the `SECURITY.md` and `SUPPORT.md` support tables, which list 0.0.26

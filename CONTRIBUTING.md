@@ -19,7 +19,8 @@ make check
 It runs the version check, the whitespace and size gates, `mvn -B
 verify` (unit tests, JaCoCo at 100 %, PMD) and the Javadoc with
 doclint. `make docs-lint` runs the Markdown, spelling, REUSE and link
-checks if you have the tools ([DEVELOPMENT.md](DEVELOPMENT.md)).
+checks, and `make audit` the advisory scan; `mise install` installs
+their tools at the versions CI runs ([DEVELOPMENT.md](DEVELOPMENT.md)).
 
 Maven refuses any dependency or plugin whose SHA-256 is not recorded in
 `.mvn/checksums/`. After changing a version, including a Dependabot
