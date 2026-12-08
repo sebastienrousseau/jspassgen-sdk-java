@@ -10,6 +10,8 @@ each release moves by `0.0.1`, in lockstep with the suite.
 
 ## [0.0.25] - Unreleased
 
+In lockstep with the jspassgen suite's 0.0.25.
+
 ### Fixed
 
 - The release notes' checksums list `SHA256SUMS` itself, so every
@@ -37,6 +39,11 @@ each release moves by `0.0.1`, in lockstep with the suite.
   4.39.3 to 4.39.5, `actions/setup-node` 7.1.0 to 7.2.0 and
   `ossf/scorecard-action` 2.5.0 to 2.6.0, each pinned by commit SHA
   (Dependabot #15).
+- The version is 0.0.25 in `pom.xml`, `Jspassgen.VERSION`,
+  `CITATION.cff`, the README install snippet and text, and the
+  `SECURITY.md` and `SUPPORT.md` support tables, where 0.0.25 is the
+  latest release and 0.0.24 is superseded. The library's behaviour is
+  unchanged.
 
 ## [0.0.24] - 2026-11-21
 
