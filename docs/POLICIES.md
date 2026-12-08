@@ -22,9 +22,10 @@
 
 ## Dependencies
 
-- No runtime dependency. JUnit Jupiter is test-only; JaCoCo, PMD, the
-  enforcer, Javadoc and CycloneDX are build plugins. Dependabot proposes
-  updates weekly.
+- No runtime dependency. JUnit Jupiter and Jazzer's JUnit integration
+  (`com.code-intelligence:jazzer-junit`, the fuzz engine, used only by
+  the fuzz tests) are test-only; JaCoCo, PMD, the enforcer, Javadoc and
+  CycloneDX are build plugins. Dependabot proposes updates weekly.
 - Maven verifies every resolved artifact against the SHA-256 recorded in
   `.mvn/checksums/` and fails on one that is missing or different.
   `make lock` re-records the file.

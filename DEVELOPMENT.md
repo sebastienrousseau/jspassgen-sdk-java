@@ -35,6 +35,10 @@ job, replays their committed inputs ([Fuzzing](#fuzzing)).
 
 ## Tests
 
+The unit tests are in `src/test/java`; the fuzz tests and their helper
+are in `src/fuzz/java`, which `pom.xml` adds to the test compilation and
+to PMD ([Fuzzing](#fuzzing)).
+
 | Location | What |
 | :--- | :--- |
 | `SecureRandomSourceTest` | Range and error cases, exact draws through `ScriptedRandom`, the rejection path, chi-squared uniformity (p = 1e-6) and a modulo-bias check |
@@ -58,6 +62,13 @@ JAZZER_FUZZ=1 JAZZER_MAX_DURATION=60s ./mvnw -B test \
 The generated corpus goes to `.cifuzz-corpus/` (ignored by git). A
 crashing input is written next to the committed ones; fix the cause and
 commit the input, so it is replayed from then on.
+
+The fuzz test sources sit in `src/fuzz/java` rather than `src/test/java`
+because OpenSSF Scorecard's Fuzzing check skips every file under
+`src/test/`; there it finds the Jazzer integration. Their inputs stay in
+`src/test/resources`, where Jazzer reads and writes them. No
+ClusterFuzzLite job runs them: this library parses no input it does not
+control, and every CI test job replays the committed inputs.
 
 ### Coverage and complexity
 

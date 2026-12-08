@@ -10,17 +10,40 @@ each release moves by `0.0.1`, in lockstep with the suite.
 
 ## [0.0.25] - Unreleased
 
+In lockstep with the jspassgen suite's 0.0.25.
+
 ### Fixed
 
 - The release notes' checksums list `SHA256SUMS` itself, so every
   asset attached to a release has its SHA-256 in the notes. The 0.0.23
   and 0.0.24 notes omitted it; the 0.0.24 notes were corrected.
+- OpenSSF Scorecard's Fuzzing check finds the Jazzer fuzz tests. Its
+  file scan skips every path under `src/test/`, so it never saw
+  `SecureRandomSourceFuzzTest` and scored the project as not fuzzed,
+  although the 0.0.23 entry below said it would recognise them.
+  `SecureRandomSourceFuzzTest` and `FuzzedRandom` move to
+  `src/fuzz/java`, which `pom.xml` adds to the test compilation and to
+  PMD; their inputs stay in `src/test/resources`, and every `mvn test`
+  still replays them. Scorecard 5.6.0 run locally scores Fuzzing 10
+  with this layout, 0 without it.
 
 ### Changed
 
 - `./mvnw` runs Maven 3.10.2 instead of 3.10.1, checked against its
   SHA-256 (cross-checked with the SHA-512 Maven Central publishes).
   The library itself is unchanged.
+- The README logo loads from cloudcdn.pro
+  (`jspassgen/v1/logos/jspassgen.svg`) instead of
+  raw.githubusercontent.com, as jspassgen's README does from 0.0.25.
+- CI actions: `github/codeql-action` (init, analyze, upload-sarif)
+  4.39.3 to 4.39.5, `actions/setup-node` 7.1.0 to 7.2.0 and
+  `ossf/scorecard-action` 2.5.0 to 2.6.0, each pinned by commit SHA
+  (Dependabot #15).
+- The version is 0.0.25 in `pom.xml`, `Jspassgen.VERSION`,
+  `CITATION.cff`, the README install snippet and text, and the
+  `SECURITY.md` and `SUPPORT.md` support tables, where 0.0.25 is the
+  latest release and 0.0.24 is superseded. The library's behaviour is
+  unchanged.
 
 ## [0.0.24] - 2026-11-21
 
