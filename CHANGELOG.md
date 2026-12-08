@@ -30,6 +30,13 @@ each release moves by `0.0.1`, in lockstep with the suite.
 - `./mvnw` runs Maven 3.10.2 instead of 3.10.1, checked against its
   SHA-256 (cross-checked with the SHA-512 Maven Central publishes).
   The library itself is unchanged.
+- The README logo loads from cloudcdn.pro
+  (`jspassgen/v1/logos/jspassgen.svg`) instead of
+  raw.githubusercontent.com, as jspassgen's README does from 0.0.25.
+- CI actions: `github/codeql-action` (init, analyze, upload-sarif)
+  4.39.3 to 4.39.5, `actions/setup-node` 7.1.0 to 7.2.0 and
+  `ossf/scorecard-action` 2.5.0 to 2.6.0, each pinned by commit SHA
+  (Dependabot #15).
 
 ## [0.0.24] - 2026-11-21
 
