@@ -252,6 +252,9 @@ make help      # every target
   recorded in `.mvn/checksums/`. GitHub Actions are pinned by commit SHA,
   and CodeQL, OSV-Scanner and OpenSSF Scorecard run in CI.
 
+The project holds the
+[OpenSSF Best Practices passing badge](https://www.bestpractices.dev/projects/17855).
+
 Report vulnerabilities according to [`SECURITY.md`](SECURITY.md).
 
 ---

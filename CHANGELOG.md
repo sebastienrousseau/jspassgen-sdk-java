@@ -12,6 +12,12 @@ each release moves by `0.0.1`, in lockstep with the suite.
 
 In lockstep with the jspassgen suite's 0.0.26.
 
+### Added
+
+- The README's Security section links the project's [OpenSSF Best
+  Practices entry](https://www.bestpractices.dev/projects/17855), which
+  reached the passing level on 2026-12-09.
+
 ### Changed
 
 - `mise.toml` pins every tool `make docs-lint` and `make audit` call,
