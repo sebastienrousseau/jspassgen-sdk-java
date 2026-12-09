@@ -23,6 +23,10 @@ In lockstep with the jspassgen suite's 0.0.26.
 
 ### Changed
 
+- Dependabot waits 7 days after a release before it proposes an update
+  (`cooldown` `default-days: 7` on every ecosystem in
+  `.github/dependabot.yml`), the minimum release age applied to every
+  dependency. Security updates are not delayed.
 - `mise.toml` pins every tool `make docs-lint` and `make audit` call,
   at the versions CI runs: OSV-Scanner 2.7.1, codespell 2.4.3, REUSE
   6.3.0, lychee 0.24.2, and Node.js 24.23.0 (npm 11.21.3) for
