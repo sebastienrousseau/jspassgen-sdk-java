@@ -14,6 +14,9 @@ In lockstep with the jspassgen suite's 0.0.26.
 
 ### Added
 
+- `docs/adr/README.md`, the index of this SDK's architecture decision
+  records, which `GOVERNANCE.md` already named but did not exist. It
+  has no record yet and points to the suite-wide records.
 - The README's Security section links the project's [OpenSSF Best
   Practices entry](https://www.bestpractices.dev/projects/17855), which
   reached the passing level on 2026-12-09.
