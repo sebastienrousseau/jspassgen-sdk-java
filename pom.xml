@@ -55,7 +55,7 @@
     <jazzer.version>0.30.0</jazzer.version>
     <!-- JaCoCo's prepare-agent sets argLine; empty when it is skipped. -->
     <argLine></argLine>
-    <project.build.outputTimestamp>2026-12-08T00:00:00Z</project.build.outputTimestamp>
+    <project.build.outputTimestamp>2026-12-10T00:00:00Z</project.build.outputTimestamp>
   </properties>
 
   <dependencyManagement>
