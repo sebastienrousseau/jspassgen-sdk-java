@@ -14,7 +14,18 @@ pull-request etiquette.
 | JDK | 17 or newer (CI: Temurin 17 and 21; `mise.toml`: 21) | The build floor is `maven.compiler.release` 17 |
 | Maven | 3.10.2 via `./mvnw` (SHA-256 checked) | Any 3.9.0+ works |
 | GNU Make | any | The task runner |
-| Optional | `osv-scanner`, `reuse`, `codespell`, `lychee`, Node.js (for `npx markdownlint-cli2`), `actionlint` | The audit, licence, spelling, link, Markdown and workflow gates |
+| OSV-Scanner | 2.7.1 (CI: `OSV_VERSION` in `audit.yml` and `release.yml`) | `make audit` |
+| Node.js | 24.23.0, with npm 11.21.3 (CI: 22) | `npx markdownlint-cli2` in `make docs-lint` |
+| codespell | 2.4.3 (CI: actions-codespell v2.4.3) | `make docs-lint` |
+| REUSE | 6.3.0 (CI: reuse-action v6.0.0, image `fsfe/reuse:6`) | `make docs-lint` |
+| lychee | 0.24.2 (CI: lychee-action v2.9.0) | `make docs-lint` |
+| uv | 0.13.12 | How mise installs codespell and REUSE |
+| Optional | `actionlint` | The workflow lint |
+
+`mise install` installs every tool above except GNU Make and
+`actionlint`, at these versions; `make check`, `make docs-lint` and
+`make audit` then need nothing else on the `PATH`. A pin in `mise.toml`
+moves with its CI counterpart.
 
 ## Every CI gate, locally
 

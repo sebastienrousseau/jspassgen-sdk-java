@@ -8,6 +8,40 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to the jspassgen suite's `0.0.x` versioning:
 each release moves by `0.0.1`, in lockstep with the suite.
 
+## [0.0.26] - 2026-12-10
+
+In lockstep with the jspassgen suite's 0.0.26.
+
+### Added
+
+- `docs/adr/README.md`, the index of this SDK's architecture decision
+  records, which `GOVERNANCE.md` already named but did not exist. It
+  has no record yet and points to the suite-wide records.
+- The README's Security section links the project's [OpenSSF Best
+  Practices entry](https://www.bestpractices.dev/projects/17855), which
+  reached the passing level on 2026-12-09.
+
+### Changed
+
+- Dependabot waits 7 days after a release before it proposes an update
+  (`cooldown` `default-days: 7` on every ecosystem in
+  `.github/dependabot.yml`), the minimum release age applied to every
+  dependency. Security updates are not delayed.
+- `mise.toml` pins every tool `make docs-lint` and `make audit` call,
+  at the versions CI runs: OSV-Scanner 2.7.1, codespell 2.4.3, REUSE
+  6.3.0, lychee 0.24.2, and Node.js 24.23.0 (npm 11.21.3) for
+  markdownlint, with uv 0.13.12 to install codespell and REUSE. After
+  `mise install`, `make check docs-lint audit` passes with no global
+  tool versions. Before, both targets failed unless every tool was
+  installed outside the repository (a mise shim with no version set
+  stops with "No version is set for shim"). JDK 21 and `./mvnw` are
+  unchanged; so is the library.
+- The version is 0.0.26 in `pom.xml`, `Jspassgen.VERSION`,
+  `CITATION.cff`, the README install snippet and text, and the
+  `SECURITY.md` and `SUPPORT.md` support tables, where 0.0.26 is the
+  latest release and 0.0.25 is superseded. The library's behaviour is
+  unchanged.
+
 ## [0.0.25] - 2026-12-08
 
 In lockstep with the jspassgen suite's 0.0.25.

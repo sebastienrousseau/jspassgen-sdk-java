@@ -1,5 +1,20 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-# Local toolchain: JDK 21 runs the build, which targets Java 17
-# (maven.compiler.release). Maven itself comes from ./mvnw.
+#
+# The local toolchain: after `mise install`, `make check`, `make
+# docs-lint` and `make audit` need nothing else. JDK 21 runs the build,
+# which targets Java 17 (maven.compiler.release); Maven itself comes
+# from ./mvnw. The other pins are the versions CI runs, so move each one
+# with its counterpart: codespell (actions-codespell v2.4.3), REUSE
+# (reuse-action v6.0.0 runs the fsfe/reuse:6 image) and lychee
+# (lychee-action v2.9.0) in docs-lint.yml, OSV-Scanner (OSV_VERSION) in
+# audit.yml and release.yml. Node runs `npx markdownlint-cli2`; 24.23.0
+# bundles npm 11.21.3, which honours min-release-age. uv is how mise
+# installs the pipx: tools; it fetches a Python if none is found.
 [tools]
 java = "21"
+node = "24.23.0"
+uv = "0.13.12"
+"pipx:codespell" = "2.4.3"
+"pipx:reuse" = { version = "6.3.0", extras = "charset-normalizer" }
+"aqua:lycheeverse/lychee" = "0.24.2"
+"aqua:google/osv-scanner" = "2.7.1"

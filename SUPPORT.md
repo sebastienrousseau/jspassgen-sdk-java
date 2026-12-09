@@ -23,7 +23,8 @@ Do not open a public issue. Follow [SECURITY.md](SECURITY.md).
 
 | Version | Supported | Notes |
 | :--- | :--- | :--- |
-| 0.0.25 | Yes | Latest release; random source only |
+| 0.0.26 | Yes | Latest release; random source only |
+| 0.0.25 | No | Superseded by 0.0.26 |
 | 0.0.24 | No | Superseded by 0.0.25 |
 | 0.0.23 | No | Superseded by 0.0.24 |
 | 0.0.22 | No | Superseded by 0.0.23 |
