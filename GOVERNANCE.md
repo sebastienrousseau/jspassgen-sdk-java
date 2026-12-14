@@ -27,7 +27,7 @@ Java callers reach it.
   once CI is green.
 - **Significant changes** (a breaking API change, a runtime dependency,
   a Java floor raise) start as an issue and are recorded as an ADR in
-  `docs/adr/`.
+  [`docs/adr/`](docs/adr/README.md).
 - **The version** moves by `0.0.1`, in lockstep with the suite; the
   maintainer decides when a release opens.
 

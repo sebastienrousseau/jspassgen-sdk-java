@@ -6,7 +6,8 @@
 
 - The language floor is **Java 17** (`maven.compiler.release` 17). CI
   builds and tests on Temurin 17 and 21; `mise.toml` pins JDK 21 for
-  local work.
+  local work, and the tools `make docs-lint` and `make audit` call at
+  the versions CI runs.
 - The floor moves only in a release whose changelog says so; the
   maintainer decides when, and the reason is recorded here.
 - `./mvnw` runs Maven 3.10.2, checked against its SHA-256. Any Maven

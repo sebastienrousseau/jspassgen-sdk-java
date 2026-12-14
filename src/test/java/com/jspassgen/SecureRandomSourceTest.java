@@ -19,7 +19,7 @@ class SecureRandomSourceTest {
 
   @Test
   void versionIsTheSuiteVersion() {
-    assertEquals("0.0.25", Jspassgen.VERSION);
+    assertEquals("0.0.26", Jspassgen.VERSION);
   }
 
   @ParameterizedTest
